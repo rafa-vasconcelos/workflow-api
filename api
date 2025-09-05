@@ -36,7 +36,7 @@
           "value": {
             "Email da empresa": "={{ $('Webhook').item.json.body.Email }}",
             "Título do negócio": "={{ $('Webhook').item.json.body.Nome }}",
-            "Qtd. de usuários": "={{ $('Webhook').item.json.body['N-mero-de-Usu-rios'] }} {{ $('Webhook').item.json.body['N-mero-de-Usu-rios'] > 1 ? \"usuários\" : \"usuário\"}}",
+            "Qtd. de usuários": "={{ $('Webhook').item.json.body.Usuarios }} {{ $('Webhook').item.json.body.Usuarios > 1 ? \"usuários\" : \"usuário\"}}",
             "Usuário responsável": "={{ $json.nome }}"
           },
           "matchingColumns": [],
